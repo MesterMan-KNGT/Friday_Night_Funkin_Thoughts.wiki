@@ -1,0 +1,13 @@
+# Welcome to the Friday_Night_Funkin_Thoughts wiki!
+
+## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
+
+## Thanks for stopping by, there's not much to document as of now
+
+### Here are the pages thus far:
+
+- Literally the first post (May 15 2025 8:30 pm EST)
+
+
+Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)
+

@@ -7,6 +7,7 @@
 ### Here are the pages thus far:
 
 - Literally the first post (May 15 2025 8:30 pm EST)
+- Pico's Homosexuality (May 16 2025 3:30 pm EST)
 
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

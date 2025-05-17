@@ -4,10 +4,11 @@
 
 ## Thanks for stopping by, there's not much to document as of now
 
-### Here are the pages thus far:
+### Here are the (3) pages thus far:
 
 - Literally the first post (May 15 2025 8:30 pm EST)
 - Pico's Homosexuality (May 16 2025 3:30 pm EST)
+- The Parents Hate Him, WHY (May 17 2025 3:39 pm EST) 
 
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

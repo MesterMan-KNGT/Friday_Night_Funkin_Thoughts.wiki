@@ -6,3 +6,5 @@
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
 * The Most Difficult Levels...in my opinion (May 18 2025 3:40 pm EST)
+
+Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

@@ -1,10 +1,11 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 
-**Here are the (4) pages thus far**
+**Here are the (5) pages thus far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
 * The Most Difficult Levels...in my opinion (May 18 2025 3:40 pm EST)
+* No post today...sorry (May 19 2025 8:23 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

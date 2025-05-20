@@ -7,5 +7,6 @@
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
 * The Most Difficult Levels...in my opinion (May 18 2025 3:40 pm EST)
 * No post today...sorry (May 19 2025 8:23 pm EST)
+* My Personal Headcanon of Senpai (May 20 2025 3:45 PM EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

@@ -1,7 +1,7 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 
-**Here are the (7) pages thus far**
+**Here are the (8) pages thus far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -9,5 +9,6 @@
 * No post today...sorry (May 19 2025 8:23 pm EST, Updated May 20 2025 3:50 pm EST)
 * My Personal Headcanon of Senpai (May 20 2025 3:45 pm EST)
 * Week 8 and 9 Predictions (May 21 2025 2:24 pm EST)
+* I'm so fatigued right now (May 22 2025 3:07 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)

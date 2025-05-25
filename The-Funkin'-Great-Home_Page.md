@@ -12,6 +12,7 @@
 * I'm so fatigued right now (May 22 2025 3:07 pm EST)
 * How Long is FNF going to take (May 23 2025 3:02 pm EST, Updated May 24 2025 6:39 pm EST)
 * FNFiller Post(May 24 2025 6:36 pm EST)
+* 10 Posts of Friday Night Funkin (May 25 2025 5:28 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)
 

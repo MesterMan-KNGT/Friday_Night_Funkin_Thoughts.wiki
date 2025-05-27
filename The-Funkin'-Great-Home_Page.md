@@ -1,7 +1,7 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 
-**Here are the (12) pages thus far**
+**Here are the (13) pages thus far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -14,7 +14,9 @@
 * FNFiller Post(May 24 2025 6:36 pm EST)
 * 10 Posts of Friday Night Funkin (May 25 2025 5:28 pm EST)
 * Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
+* They Posted! OMG! (May 27 2025 3:25 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)
+Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
 ...Also if I don't post for a while, it's because I've ran out of ideas and am just yapping, just so you know

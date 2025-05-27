@@ -16,7 +16,8 @@
 * Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
 
-Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin)
+Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
+
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
 ...Also if I don't post for a while, it's because I've ran out of ideas and am just yapping, just so you know

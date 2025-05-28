@@ -21,4 +21,6 @@ Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch
 
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
-...Also if I don't post for a while, it's because I've ran out of ideas and am just yapping, just so you know (or maybe it's because I've given up "blogging" and want to spend my life properly, and you should too)
+...Also if I don't post for a while, it's because I've ran out of ideas and am just yapping, just so you know 
+
+Don't get me wrong, absolutely still love the game, but I need a long overdue break from the Internet, or at least anything inter-social related. Sorry if I came off as rude, I realize that my tone does come off as that. If you want to continue having a social life online, that's totally fine, but just know that having a few IRL friends is also a great idea!

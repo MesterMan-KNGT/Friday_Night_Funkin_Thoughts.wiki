@@ -1,7 +1,7 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! Ended 2025, lasted 14 days
 
-**Here are the (14) pages**
+**Here are the (15) pages**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -15,12 +15,12 @@
 * 10 Posts of Friday Night Funkin (May 25 2025 5:28 pm EST)
 * Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
-* Let's be real for a second here (May 28 2025 11:26 am EST) The last post, I'm so sorry
+* Let's be real for a second here (May 28 2025 11:26 am EST) 
+* The Funny Thing (June 2 2025 1:49 pm EST) 
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
-...Also if I don't post for a while, it's because I've ran out of ideas and am just yapping, just so you know 
 
 Don't get me wrong, absolutely still love the game, but I need a long overdue break from the Internet, or at least anything inter-social related. Sorry if I came off as rude, I realize that my tone does come off as that. If you want to continue having a social life online, that's totally fine, but just know that having a few IRL friends is also a great idea!

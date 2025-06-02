@@ -16,7 +16,7 @@
 * Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
 * Let's be real for a second here (May 28 2025 11:26 am EST) 
-* The Funny Thing (June 2 2025 1:49 pm EST) 
+* The Funny Thing... (June 2 2025 1:49 pm EST) 
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

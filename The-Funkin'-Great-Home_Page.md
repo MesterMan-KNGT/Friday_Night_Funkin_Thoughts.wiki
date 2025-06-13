@@ -2,7 +2,7 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (15) pages so far**
+**Here are the (16) pages so far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -18,6 +18,7 @@
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
 * Let's be real for a second here (May 28 2025 11:26 am EST) 
 * The Funny Thing... (June 2 2025 1:49 pm EST) 
+* The Funk is Happening with 0.8.0??? (June 13 2025 (Ooh spoopy Friday) 9:05 am EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

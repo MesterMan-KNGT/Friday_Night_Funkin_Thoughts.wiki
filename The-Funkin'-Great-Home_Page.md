@@ -1,7 +1,8 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
-## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! Ended 2025, lasted 14 days
+## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
+## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (15) pages**
+**Here are the (15) pages so far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -23,4 +24,4 @@ Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
 
-Don't get me wrong, absolutely still love the game, but I need a long overdue break from the Internet, or at least anything inter-social related. Sorry if I came off as rude, I realize that my tone does come off as that. If you want to continue having a social life online, that's totally fine, but just know that having a few IRL friends is also a great idea!
+Update: I'm back, time to publish some more bloggies. I won't force myself though, that was my problem last time, and look where THAT got me, honestly, tsk tsk tsk

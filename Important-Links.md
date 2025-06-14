@@ -1,0 +1,83 @@
+# So you are (or want to be) a hardcore fan of Friday Night Funkin.
+## These links are specifically to inform you and incite creativity in the average FNF fan, satisfaction guaranteed with your money back!
+
+
+### Official Game Stuff:
+
+Play the game on Newgrounds here (and read the reviews if you want to): [FNF Newgrounds](https://www.newgrounds.com/portal/view/770371)
+
+Play and Download the game from itch.io here (just don't look at the comments, kay): [FNF itch.io](https://ninja-muffin24.itch.io/funkin) 
+
+If you wanna Play the demo from Ludum Dare 47: [FNF First Prototype](https://ninja-muffin24.itch.io/friday-night-funkin)
+
+There's also multiple websites which have FNF on it, like Poki, but I advise you to use the official ones linked above. The same goes for the mobile port, which'll be out soon.
+
+_GitHub Links for anyone who wants to locate assets and create your own version of FridayNightFunkin:_
+
+This is the main GitHub, used for documenting milestones (updates) and for reporting bugs: [FunkinMain](https://github.com/FunkinCrew/Funkin/tree/main)
+
+This is the GitHub they use for storing asset files: [FunkinAssets](https://github.com/FunkinCrew/funkin.assets/)
+
+### Official News Stuff:
+
+_Here are the Twitter/X accounts to follow first_
+
+The Funkin Crew's official Twitter Account: [@FNF_Developers](https://x.com/FNF_Developers) 
+
+A fan-run account on all news FNF-related (They even have a mascot representing them): [@News_Funkin](https://x.com/News_Funkin)
+
+Another fan-run account dedicated to preserving content from FNF: [@FunkinRemnants](https://x.com/FunkinRemnants)
+
+_And now the Twitter/X accounts that belong to the developers_
+
+The account for the head programmer and lead developer Ninjamuffin099: [@ninja_muffin99](https://x.com/ninja_muffin99)
+
+The account for the lead animator PhantomArcade (Dave, we love him so funkin' much): [@PhantomArcade3K](https://x.com/PhantomArcade3K)
+
+The account for the music man himself KawaiSprite (aka Issac Garcia): [@kawaisprite](https://x.com/kawaisprite)
+
+The account for the stylst of the group evilsk8r: [@evilsk8r](https://x.com/evilsk8r)
+
+The account for the social media manager and also music producer Saruky: [@Saruky__](https://x.com/Saruky__)
+
+The account for the voice of Tankmen and also artist of the logo JohnnyUtah!:[@JohnnyUtahNG](https://x.com/JohnnyUtahNG)
+
+The account for the guy who made Newgrounds (the sole reason this game exists): [@TomFulp](https://x.com/TomFulp)
+
+_Newgrounds accounts to follow (if you have an account there, I strongly urge you to make one to save medals and game progress):_
+
+This one is for ninjamuffin: [NinjaMuffin099NG](https://ninjamuffin99.newgrounds.com/)
+
+And this one is for PhantomArcade: [PhantomArcadeNG](https://phantomarcade.newgrounds.com/)
+
+And then this one is for KawaiSprite: [KawaispriteNG](https://kawaisprite.newgrounds.com/)
+
+And this one is for evilsk8r: [Evilsk8rNG](https://evilsk8r.newgrounds.com/games)
+
+And this one is for JohnnyUtah: [JohnnyUtahNG](https://johnnyutah.newgrounds.com/)
+
+I would give the link for Tom Fulp, but his Newgrounds is easy to find, to be honest
+
+_Other Important Links_
+
+The official website for The Funkin' Crew Inc: [Funkin.Me](https://funkin.me/)
+
+One of the most pro-active programmers on the Github, Hundrec's Twitter Account: [@Hundrec](https://x.com/Hundrec)
+
+This guy is quite literally one of the BEST programmers for the GitHub, EliteMasterEric's Twitter: [@EliteMasterEric](https://x.com/EliteMasterEric)
+
+Here, take his Newgrounds as well: [EliteMasterEricNG](https://elitemastereric.newgrounds.com/)
+
+### Wikis to Follow for information and trivia (because who doesn't love a good fun fact)!:
+
+This is the unofficial wikipedia about anything FNF related pertaining to the main game: [FridayNightFunkin Wiki.gg](https://fridaynightfunkin.wiki.gg/)
+
+This wikipedia has the mods documented (not all of them, but most): [FridayNightFunkingFandom](https://fridaynightfunking.fandom.com/wiki) 
+
+### Closing Words
+
+Still a WIP, expect more updates soon
+
+Thanks for checking on my Links page, now you're more than well-informed about the culture of FNF and can stay up to date with all the latest news and updates, like me. Have an amazing rest of the day!
+
+Getting Freaky on a Friday Night, Yeah!

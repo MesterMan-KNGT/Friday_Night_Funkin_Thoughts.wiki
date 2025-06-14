@@ -19,7 +19,21 @@ This is the main GitHub, used for documenting milestones (updates) and for repor
 
 This is the GitHub they use for storing asset files: [FunkinAssets](https://github.com/FunkinCrew/funkin.assets/)
 
-### Official News Stuff:
+### GitHub accounts to follow: 
+
+This is for the head programmer himself: [Ninjamuffin's GitHub Account (almost to 1,000!)](https://github.com/ninjamuffin99)
+
+This one is for EliteMasterEric, an IMPORTANT figure in FNF programming: [EliteMasterEric's GitHub Account](https://github.com/EliteMasterEric)
+
+Hundrec manages the pull requests and commits and other stuff, they're quite important too: [Hundrec's GitHub](https://github.com/Hundrec)
+
+The dude who made his own modded FNF engine that lots of people use, consider checking him out: [Kade's GitHub Account](https://github.com/Kade-github)
+
+Lasercar, also a fantastic person and wonderful contributor, check them out here:  [Lasercar's GitHub Account](https://github.com/Lasercar)
+
+AbnormalPoof, who also manages commits and does milestone stuff too, has one too: [AbnormalPoof's GitHub Account](https://github.com/AbnormalPoof)
+
+### Official (and Unofficial) News Stuff:
 
 _Here are the Twitter/X accounts to follow first_
 
@@ -29,7 +43,7 @@ A fan-run account on all news FNF-related (They even have a mascot representing 
 
 Another fan-run account dedicated to preserving content from FNF: [@FunkinRemnants](https://x.com/FunkinRemnants)
 
-_And now the Twitter/X accounts that belong to the developers_
+### And now the Twitter/X accounts that belong to the developers
 
 The account for the head programmer and lead developer Ninjamuffin099: [@ninja_muffin99](https://x.com/ninja_muffin99)
 
@@ -45,7 +59,7 @@ The account for the voice of Tankmen and also artist of the logo JohnnyUtah!:[@J
 
 The account for the guy who made Newgrounds (the sole reason this game exists): [@TomFulp](https://x.com/TomFulp)
 
-_Newgrounds accounts to follow (if you have an account there, I strongly urge you to make one to save medals and game progress):_
+### Newgrounds accounts to follow (if you have an account there, I strongly urge you to make one to save medals and game progress):
 
 This one is for ninjamuffin: [NinjaMuffin099NG](https://ninjamuffin99.newgrounds.com/)
 
@@ -59,7 +73,7 @@ And this one is for JohnnyUtah: [JohnnyUtahNG](https://johnnyutah.newgrounds.com
 
 I would give the link for Tom Fulp, but his Newgrounds is easy to find, to be honest
 
-_Other Important Links_
+### Other Important Links:
 
 The official website for The Funkin' Crew Inc: [Funkin.Me](https://funkin.me/)
 
@@ -74,6 +88,20 @@ Emma/MtH did the charting for the original weeks (and possibly the Pico Mixes to
 Their Official Youtube Link:  [FNF_DevelopersYT](https://youtube.com/@fnf_developers)
 
 This is their TikTok (use YT shorts or watch Youtube instead, you punk): [FNF_Developers StinkyPooPoo TikTok](https://www.tiktok.com/@fnf_developers)
+
+This is for PhantomArcade's Youtube Channel (forgot to add it earlier, whoops): [PhantomArcade YT](https://www.youtube.com/@PhantomArcade)
+
+Oh yeah, take his Instagram as well, he relatively updates it frequently: [PhantomArcade Insta](https://www.instagram.com/phantomarcade/)
+
+This is the YT account for Issac Garcia aka KawaiSprite: [KawaiSprite YT (new album STAR out now)](https://www.youtube.com/@KawaiSprite)
+
+Not usually known for his YT account, but Ninjamuffin has one, here ya go: [NinjaMuffin099 YT](https://www.youtube.com/@ninjamofin/videos)
+
+### Listen to the music here:
+
+The BandCamp page, listen to high quality FNF soundtrack for free and download it for a price: [KawaiSprite BandCamp](https://kawaisprite.bandcamp.com/)
+
+All the newest music for FNF can be listened to on here, additionally, including the Pitstop 2 update: [FunkinSound YT Album Releases](https://www.youtube.com/@FunkinSound/releases)
 
 ### Wikis to Follow for information and trivia (because who doesn't love a good fun fact)!:
 

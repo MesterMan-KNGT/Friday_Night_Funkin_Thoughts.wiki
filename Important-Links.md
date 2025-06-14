@@ -1,4 +1,5 @@
 # So you are (or want to be) a hardcore fan of Friday Night Funkin.
+
 ## These links are specifically to inform you and incite creativity in the average FNF fan, satisfaction guaranteed with your money back!
 
 
@@ -72,11 +73,19 @@ Emma/MtH did the charting for the original weeks (and possibly the Pico Mixes to
 
 Their Official Youtube Link:  [FNF_DevelopersYT](https://youtube.com/@fnf_developers)
 
+This is their TikTok (use YT shorts or watch Youtube instead, you punk): [FNF_Developers StinkyPooPoo TikTok](https://www.tiktok.com/@fnf_developers)
+
 ### Wikis to Follow for information and trivia (because who doesn't love a good fun fact)!:
 
 This is the unofficial wikipedia about anything FNF related pertaining to the main game: [FridayNightFunkin Wiki.gg](https://fridaynightfunkin.wiki.gg/)
 
 This wikipedia has the mods documented (not all of them, but most): [FridayNightFunkingFandom](https://fridaynightfunking.fandom.com/wiki) 
+
+### Speaking of mods, here are some important modders to check out, yeah!:
+
+bbpanzu's account (he made mods like Vs. Carol, Vs. Sunday, and Vs. Sky): [@bbpnz213](https://x.com/bbpnz213)
+
+...To be fair, I don't know that many famous FNF modders because I focus on the main game, so 🤷
 
 ### Other Important Stuff:
 
@@ -84,9 +93,11 @@ This is the link for the mega-document file which contains all the informaton yo
 
 This is the Funkin Crew's official GitHub page (in case you're wondering what it looks like/has): [FunkinCrew.git](https://github.com/FunkinCrew)
 
-If FNF animations are your thing, Kyano makes some of the best of those, following the original style to a tee: [@Kyan0o_](https://x.com/Kyan0o_)
+If FNF fan-made animations are your thing, Kyano makes some of the best of those, following the original style to a tee: [@Kyan0o_](https://x.com/Kyan0o_)
 
 And also here's their YT page as well, with all swearing censored, but overall less content: [Kyan0oYT](https://www.youtube.com/@Kyan0o)
+
+There's a competition for FNF mods being judged right now (and every year) called FunkKast, check out their Twitter here: [FunkKast(No Longer Accepting Entries rn)](https://x.com/FUNKKAST)
 
 ### Closing Words
 
@@ -95,3 +106,4 @@ Still a WIP, expect more updates soon
 Thanks for checking on my Links page, now you're more than well-informed about the culture of FNF and can stay up to date with all the latest news and updates, like me. Have an amazing rest of the day!
 
 Getting Freaky on a Friday Night, Yeah!
+

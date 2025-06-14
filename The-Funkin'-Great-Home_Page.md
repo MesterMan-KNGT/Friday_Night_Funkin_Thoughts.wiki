@@ -18,7 +18,7 @@
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
 * Let's be real for a second here (May 28 2025 11:26 am EST) 
 * The Funny Thing... (June 2 2025 1:49 pm EST) 
-* The Funk is Happening with 0.8.0??? (June 13 2025 (Ooh spoopy Friday) 9:05 am EST)
+* The Funk is Happening with 0.8.0??? (June 13 2025 (Ooh spoopy Friday) 9:05 am EST, Updated June 13 2025 8:51 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

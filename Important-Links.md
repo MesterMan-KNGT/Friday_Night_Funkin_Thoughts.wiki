@@ -68,11 +68,25 @@ This guy is quite literally one of the BEST programmers for the GitHub, EliteMas
 
 Here, take his Newgrounds as well: [EliteMasterEricNG](https://elitemastereric.newgrounds.com/)
 
+Emma/MtH did the charting for the original weeks (and possibly the Pico Mixes too??) as well as producing the Week 6 version of Breakfast: [@emmnyaa](https://x.com/emmnyaa)
+
+Their Official Youtube Link:  [FNF_DevelopersYT](https://youtube.com/@fnf_developers)
+
 ### Wikis to Follow for information and trivia (because who doesn't love a good fun fact)!:
 
 This is the unofficial wikipedia about anything FNF related pertaining to the main game: [FridayNightFunkin Wiki.gg](https://fridaynightfunkin.wiki.gg/)
 
 This wikipedia has the mods documented (not all of them, but most): [FridayNightFunkingFandom](https://fridaynightfunking.fandom.com/wiki) 
+
+### Other Important Stuff:
+
+This is the link for the mega-document file which contains all the informaton you need to get modding: [FunkinModding.git](https://github.com/FunkinCrew/awesome-funkin-resources/tree/main)
+
+This is the Funkin Crew's official GitHub page (in case you're wondering what it looks like/has): [FunkinCrew.git](https://github.com/FunkinCrew)
+
+If FNF animations are your thing, Kyano makes some of the best of those, following the original style to a tee: [@Kyan0o_](https://x.com/Kyan0o_)
+
+And also here's their YT page as well, with all swearing censored, but overall less content: [Kyan0oYT](https://www.youtube.com/@Kyan0o)
 
 ### Closing Words
 

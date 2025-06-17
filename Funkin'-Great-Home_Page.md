@@ -16,7 +16,7 @@
 * 10 Posts of Friday Night Funkin (May 25 2025 5:28 pm EST)
 * Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
 * They Posted! OMG! (May 27 2025 3:25 pm EST)
-* Let's be real for a second here (May 28 2025 11:26 am EST) 
+* Let's be real for a second here (May 28 2025 11:26 am EST, deleted sulky crash-out June 16 2025 10:06 pm EST) 
 * The Funny Thing... (June 2 2025 1:49 pm EST) 
 * The Funk is Happening with 0.8.0??? (June 13 2025 (Ooh spoopy Friday) 9:05 am EST, Updated June 13 2025 8:51 pm EST)
 
@@ -26,3 +26,5 @@ Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrou
 
 
 Update: I'm back, time to publish some more bloggies. I won't force myself though, that was my problem last time, and look where THAT got me, honestly, tsk tsk tsk
+
+Update 6/16: Computer's getting fixed, gonna take at least a week, be patient with me til then...

@@ -111,9 +111,13 @@ This wikipedia has the mods documented (not all of them, but most): [FridayNight
 
 ### Speaking of mods, here are some important modders to check out, yeah!:
 
-bbpanzu's account (he made mods like Vs. Carol, Vs. Sunday, and Vs. Sky): [@bbpnz213](https://x.com/bbpnz213)
+bbpanzu's account (he made mods like Vs. Carol, Vs. Sunday, and Vs. Sky): [@bbpnz213](https://x.com/bbpnz213) 
 
-...To be fair, I don't know that many famous FNF modders because I focus on the main game, so 🤷
+clowfoe's account (he made Vs Imposter aka FNF UPDOG): [@clowfoe](https://x.com/clowfoe)
+
+NonsenseHumor's account (he made A Nonsensical Friday Night and helped orchestrate the spinoffs, he might even be in the main game :O ): [@NonsenseNH](https://x.com/NonsenseNH)
+
+RetroSpecter's account (he makes music and art, the best of both worlds, and made the Vs. RetroSpecter mod involving a certain sexy moth whom I absolutely adore): [@RetroSpecter_](https://x.com/RetroSpecter_)
 
 ### Other Important Stuff:
 

@@ -9,6 +9,8 @@ Play the game on Newgrounds here (and read the reviews if you want to): [FNF New
 
 Play and Download the game from itch.io here (just don't look at the comments, kay): [FNF itch.io](https://ninja-muffin24.itch.io/funkin) 
 
+Pre-Register for the The Mobile Port here: [FNF Google Play](https://play.google.com/store/apps/details?id=me.funkin.fnf)
+
 If you wanna Play the demo from Ludum Dare 47: [FNF First Prototype](https://ninja-muffin24.itch.io/friday-night-funkin)
 
 There's also multiple websites which have FNF on it, like Poki, but I advise you to use the official ones linked above. The same goes for the mobile port, which'll be out soon.

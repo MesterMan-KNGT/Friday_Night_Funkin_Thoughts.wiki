@@ -27,5 +27,8 @@ Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch
 
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
+Mobile Version can be found here (Must be using iOS or Android device to with right specs to install though): [Friday Night Funkin on Mobile](https://play.google.com/store/apps/details?id=me.funkin.fnf)
+
+
 
 Update: I'm back, time to publish some more bloggies. I won't force myself though, that was my problem last time, and look where THAT got me, honestly, tsk tsk tsk

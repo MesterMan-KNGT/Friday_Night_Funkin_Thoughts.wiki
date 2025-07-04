@@ -53,7 +53,7 @@ The account for the lead animator PhantomArcade (Dave, we love him so funkin' mu
 
 The account for the music man himself KawaiSprite (aka Issac Garcia): [@kawaisprite](https://x.com/kawaisprite)
 
-The account for the stylst of the group evilsk8r: [@evilsk8r](https://x.com/evilsk8r)
+The account for the stylist of the group evilsk8r: [@evilsk8r](https://x.com/evilsk8r)
 
 The account for the social media manager and also music producer Saruky: [@Saruky__](https://x.com/Saruky__)
 

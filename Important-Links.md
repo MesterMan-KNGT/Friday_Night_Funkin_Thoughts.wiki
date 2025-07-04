@@ -73,6 +73,8 @@ And this one is for evilsk8r: [Evilsk8rNG](https://evilsk8r.newgrounds.com/games
 
 And this one is for JohnnyUtah: [JohnnyUtahNG](https://johnnyutah.newgrounds.com/)
 
+KadeDev's Newgrounds account (because he helps with FNF, as of recently, see "OIL" for specific examples: [KadeDevlNG](https://kadedevl.newgrounds.com/)
+
 I would give the link for Tom Fulp, but his Newgrounds is easy to find, to be honest
 
 ### Other Important Links:
@@ -128,6 +130,10 @@ RozeBud's account, they do FNF stuff (their most famous work is helping with the
 This is the link for the mega-document file which contains all the informaton you need to get modding: [FunkinModding.git](https://github.com/FunkinCrew/awesome-funkin-resources/tree/main)
 
 This is the Funkin Crew's official GitHub page (in case you're wondering what it looks like/has): [FunkinCrew.git](https://github.com/FunkinCrew)
+
+KadeDev's Twitter/X account (he made his own modding engine and is now part of the FNF team, an ascended fanboy, if you will): [@kade0913](https://x.com/kade0913)
+
+Take his YT as well (he shows himself doing perfect runs for the original game and mods): [KadeDev YT](https://www.youtube.com/@KadeDev_) 
 
 If FNF fan-made animations are your thing, Kyano makes some of the best of those, following the original style to a tee: [@Kyan0o_](https://x.com/Kyan0o_)
 

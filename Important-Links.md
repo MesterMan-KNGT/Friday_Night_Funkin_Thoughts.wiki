@@ -121,6 +121,8 @@ NonsenseHumor's account (he made A Nonsensical Friday Night and helped orchestra
 
 RetroSpecter's account (he makes music and art, the best of both worlds, and made the Vs. RetroSpecter mod involving a certain sexy moth whom I absolutely adore): [@RetroSpecter_](https://x.com/RetroSpecter_)
 
+RozeBud's account, they do FNF stuff (their most famous work is helping with the Full Tricky Mod's music and programming): [@helpme_thebigt](https://x.com/helpme_thebigt)
+
 ### Other Important Stuff:
 
 This is the link for the mega-document file which contains all the informaton you need to get modding: [FunkinModding.git](https://github.com/FunkinCrew/awesome-funkin-resources/tree/main)

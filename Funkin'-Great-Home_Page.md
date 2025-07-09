@@ -2,7 +2,7 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (19) pages so far**
+**Here are the (20) pages so far**
 * Literally the first post (May 15 2025 8:30 pm EST)
 * Pico's Homosexuality (May 16 2025 3:30 pm EST)
 * The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
@@ -22,6 +22,7 @@
 * I'm back to playing FNF again (June 25 2025 10:03 am EST) 
 * A quick update from me about Wandaboy and my life in general (June 27 2025 2:25 pm EST)
 * Some of the Best and Hand-picked FNF News Today (July 1 2025 3:52 pm EST)
+* My Favorite Mod Characters (Part 1) (July 9 2025 2:23 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

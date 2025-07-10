@@ -28,7 +28,9 @@ Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch
 
 Also check it out here: [Friday Night Funkin' on Newgrounds](https://www.newgrounds.com/portal/view/770371)
 
-Mobile Version can be found here (Must be using iOS or Android device to with right specs to install though): [Friday Night Funkin on Mobile](https://play.google.com/store/apps/details?id=me.funkin.fnf)
+Mobile Version can be found here (Must be using iOS 16.0 or Android device with right specs): [Friday Night Funkin on Mobile](https://apps.apple.com/us/app/friday-night-funkin-mobile/id6740428530)
+
+Old Link I used (for those who want it installed Google Play style): [FNF on Google Play for Google Pixels and such](https://play.google.com/store/apps/details?id=me.funkin.fnf)
 
 
 

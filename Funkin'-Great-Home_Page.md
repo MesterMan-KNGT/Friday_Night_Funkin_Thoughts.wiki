@@ -2,27 +2,29 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (20) pages so far**
-* Literally the first post (May 15 2025 8:30 pm EST)
-* Pico's Homosexuality (May 16 2025 3:30 pm EST)
-* The Parents Hate Him, WHY (May 17 2025 3:39 pm EST)
-* The Most Difficult Levels...in my opinion (May 18 2025 3:40 pm EST)
-* No post today...sorry (May 19 2025 8:23 pm EST, Updated May 20 2025 3:50 pm EST)
-* My Personal Headcanon of Senpai (May 20 2025 3:45 pm EST)
-* Week 8 and 9 Predictions (May 21 2025 2:24 pm EST)
-* I'm so fatigued right now (May 22 2025 3:07 pm EST)
-* How Long is FNF going to take (May 23 2025 3:02 pm EST, Updated May 24 2025 6:39 pm EST)
-* FNFiller Post(May 24 2025 6:36 pm EST)
-* 10 Posts of Friday Night Funkin (May 25 2025 5:28 pm EST)
-* Let’s talk about the itch.io comments page briefly(May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
-* They Posted! OMG! (May 27 2025 3:25 pm EST)
-* Let's be real for a second here (May 28 2025 11:26 am EST, deleted sulky crash-out June 16 2025 10:06 pm EST) 
-* The Funny Thing... (June 2 2025 1:49 pm EST) 
-* The Funk is Happening with 0.8.0??? (June 13 2025 (Ooh spoopy Friday) 9:05 am EST, Updated June 13 2025 8:51 pm EST)
-* I'm back to playing FNF again (June 25 2025 10:03 am EST) 
-* A quick update from me about Wandaboy and my life in general (June 27 2025 2:25 pm EST)
-* Some of the Best and Hand-picked FNF News Today (July 1 2025 3:52 pm EST)
-* My Favorite Mod Characters (Part 1) (July 9 2025 2:23 pm EST)
+**Here are the (21) pages so far**
+* [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
+* [Pico's Homosexuality](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Homosexuality) (May 16 2025 3:30 pm EST)
+* [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
+* [The Most Difficult Levels...in my opinion](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Most%20Difficult%20Levels%20of%20FNF...in%20my%20opinion) (May 18 2025 3:40 pm EST)
+* [No post today...sorry](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20post%20today...sorry) (May 19 2025 8:23 pm EST, Updated May 20 2025 3:50 pm EST)
+* [My Personal Headcanon of Senpai](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/My%20Personal%20Headcanon%20of%20Senpai) (May 20 2025 3:45 pm EST)
+* [Week 8 and 9 Predictions](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Week%208%20and%209%20Predictions) (May 21 2025 2:24 pm EST)
+* [I'm so fatigued right now](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/I'm%20so%20fatigued%20right%20now) (May 22 2025 3:07 pm EST)
+* [How Long is FNF going to take](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/How%20Long%20is%20FNF%20going%20to%20take) (May 23 2025 3:02 pm EST, Updated May 24 2025 6:39 pm EST)
+* [FNFiller Post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/FNFiller%20Post) (May 24 2025 6:36 pm EST)
+* [10 Posts of Friday Night Funkin](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/10%20Posts%20of%20Friday%20Night%20Funkin!) (May 25 2025 5:28 pm EST)
+* [Let's talk about the itch.io comments page briefly](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Let%E2%80%99s%20talk%20about%20the%20itch.io%20comments%20page%20briefly) (May 26 2025 6:45 pm EST) aka Memorial Day Complaint Post!
+* [They Posted! OMG!](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/They%20Posted!%20OMG!) (May 27 2025 3:25 pm EST)
+* [Let's be real for a second here](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Let's%20be%20real%20for%20a%20second%20here) (May 28 2025 11:26 am EST, deleted sulky crash-out June 16 2025 10:06 pm EST) 
+* [The Funny Thing...](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Funny%20Thing...) (June 2 2025 1:49 pm EST) 
+* [The Funk is Happening with 0.8.0???](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Funk%20is%20Happening%20with%200.8.0%3F%3F%3F) (June 13 2025 (Ooh spoopy Friday) 9:05 am EST, Updated June 13 2025 8:51 pm EST)
+* [I'm back to playing FNF again](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/I%E2%80%99m%20back%20to%20playing%20FNF%20again) (June 25 2025 10:03 am EST) 
+* [A quick update from me about Wandaboy and my life in general](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/A%20quick%20update%20from%20me%20about%20Wandaboy%20and%20my%20life%20in%20general)  (June 27 2025 2:25 pm EST)
+* [Some of the Best and Hand-picked FNF news Today](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Some%20of%20the%20Best%20and%20Handpicked%20FNF%20News%20Today) (July 1 2025 3:52 pm EST)
+* [My Favorite Mod Characters (Part 1)](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/My%20Favorite%20Mod%20Characters%20(Part%201)) (Part 1) (July 9 2025 2:23 pm EST)
+* [Planned Release Date for Mobile and FMC Part 2](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Planned%20Release%20Date%20for%20Mobile%20and%20FMC%20Part%202) (July 10 2025 2:04 pm EST)
+
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

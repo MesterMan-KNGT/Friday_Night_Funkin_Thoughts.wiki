@@ -47,6 +47,8 @@ A fan-run account on all news FNF-related (They even have a mascot representing 
 
 Another fan-run account dedicated to preserving content from FNF: [@FunkinRemnants](https://x.com/FunkinRemnants)
 
+...Honestly, I was going to put them here earlier, but all things considered, this account is for da memes, don't trust them (but if you want the funnies, here ya go): [@Fnfupdatenews](https://x.com/fnfupdatenews)
+
 ### And now the Twitter/X accounts that belong to the developers
 
 The account for the head programmer and lead developer Ninjamuffin099: [@ninja_muffin99](https://x.com/ninja_muffin99)

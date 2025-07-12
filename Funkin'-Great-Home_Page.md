@@ -4,7 +4,7 @@
 
 **Here are the (21) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
-* [Pico's Homosexuality](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Homosexuality) (May 16 2025 3:30 pm EST)
+* [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)
 * [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
 * [The Most Difficult Levels...in my opinion](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Most%20Difficult%20Levels%20of%20FNF...in%20my%20opinion) (May 18 2025 3:40 pm EST)
 * [No post today...sorry](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20post%20today...sorry) (May 19 2025 8:23 pm EST, Updated May 20 2025 3:50 pm EST)

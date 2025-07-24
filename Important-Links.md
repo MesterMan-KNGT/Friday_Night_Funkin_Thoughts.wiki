@@ -2,7 +2,6 @@
 
 ## These links are specifically to inform you and incite creativity in the average FNF fan, satisfaction guaranteed with your money back!
 
-
 ### Official Game Stuff:
 
 Play the game on Newgrounds here (and read the reviews if you want to): [FNF Newgrounds](https://www.newgrounds.com/portal/view/770371)

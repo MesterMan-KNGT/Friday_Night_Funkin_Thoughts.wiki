@@ -65,6 +65,8 @@ The account for the voice of Tankmen and also artist of the logo JohnnyUtah!:[@J
 
 The account for the guy who made Newgrounds (the sole reason this game exists): [@TomFulp](https://x.com/TomFulp)
 
+The account for the main developer (I think) of the Mobile port, MoonDroid: [ZackDroidCoder](https://x.com/ZackDroidCoder)
+
 ### Newgrounds accounts to follow (if you have an account there, I strongly urge you to make one to save medals and game progress):
 
 This one is for ninjamuffin: [NinjaMuffin099NG](https://ninjamuffin99.newgrounds.com/)
@@ -77,7 +79,7 @@ And this one is for evilsk8r: [Evilsk8rNG](https://evilsk8r.newgrounds.com/games
 
 And this one is for JohnnyUtah: [JohnnyUtahNG](https://johnnyutah.newgrounds.com/)
 
-KadeDev's Newgrounds account (because he helps with FNF, as of recently, see "OIL" for specific examples: [KadeDevlNG](https://kadedevl.newgrounds.com/)
+KadeDev's Newgrounds account (because he helps with FNF, as of recently, see this page for specific examples: [KadeDevlNG](https://kadedevl.newgrounds.com/)
 
 I would give the link for Tom Fulp, but his Newgrounds is easy to find, to be honest
 
@@ -86,6 +88,8 @@ I would give the link for Tom Fulp, but his Newgrounds is easy to find, to be ho
 The official website for The Funkin' Crew Inc: [Funkin.Me](https://funkin.me/)
 
 One of the most pro-active programmers on the Github, Hundrec's Twitter Account: [@Hundrec](https://x.com/Hundrec)
+
+The account for the other pro-active programmer/pull request recollector/milestone manager, AbnormalPoof: [@pictochat3](https://x.com/pictochat3)
 
 This guy is quite literally one of the BEST programmers for the GitHub, EliteMasterEric's Twitter: [@EliteMasterEric](https://x.com/EliteMasterEric)
 
@@ -128,6 +132,8 @@ NonsenseHumor's account (he made A Nonsensical Friday Night and helped orchestra
 RetroSpecter's account (he makes music and art, the best of both worlds, and made the Vs. RetroSpecter mod involving a certain sexy moth whom I absolutely adore): [@RetroSpecter_](https://x.com/RetroSpecter_)
 
 RozeBud's account, they do FNF stuff (their most famous work is helping with the Full Tricky Mod's music and programming): [@helpme_thebigt](https://x.com/helpme_thebigt)
+
+BetaSheep's X account, they worked on the Jeffy's Endless Aethos mod for FNF, they are going through a tough time right now, so any and all support should be given: [@That0neZer0](https://x.com/That0neZer0)
 
 ### Other Important Stuff:
 

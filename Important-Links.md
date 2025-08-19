@@ -134,6 +134,21 @@ RozeBud's account, they do FNF stuff (their most famous work is helping with the
 
 BetaSheep's X account, they worked on the Jeffy's Endless Aethos mod for FNF, they are going through a tough time right now, so any and all support should be given: [@That0neZer0](https://x.com/That0neZer0)
 
+### Modding Links:
+
+This is where most FNF mods are located, this is their main page: [GameBanana FNF Home Page](https://gamebanana.com/games/8694)
+
+If you want dive right in to the mods list, this is the GameBanana link for ya: [GameBanana FNF Mods Page](https://gamebanana.com/mods/games/8694)
+
+Individual people have their own GameBanana pages too, here's bbpanzu's for reference [BBPanzu's GameBanana Page](https://gamebanana.com/members/1764067)
+
+Here's the link for KadeDev: [KadeDev's GameBanana Page](https://gamebanana.com/members/1774971)
+
+And the one for the other music developer of FNF, Saruky: [Saruky's GameBanana Page](https://gamebanana.com/members/1856505)
+
+GameJolt is also a great place to find FNF mods and publish them, here's the link for the FNF side of the website: [GameJolt FNF portion(Hosting over 10,000 mods)](https://gamejolt.com/search/games?q=friday+night+funkin)
+
+
 ### Other Important Stuff:
 
 This is the link for the mega-document file which contains all the informaton you need to get modding: [FunkinModding.git](https://github.com/FunkinCrew/awesome-funkin-resources/tree/main)
@@ -148,7 +163,9 @@ If FNF fan-made animations are your thing, Kyano makes some of the best of those
 
 And also here's their YT page as well, with all swearing censored, but overall less content: [Kyan0oYT](https://www.youtube.com/@Kyan0o)
 
-There's a competition for FNF mods being judged right now (and every year) called FunkKast, check out their Twitter here: [FunkKast(No Longer Accepting Entries rn)](https://x.com/FUNKKAST)
+There's a competition for FNF mods being judged called FunkKast, check out their Twitter here: [FunkKast(FK3 Literally Just Happened)](https://x.com/FUNKKAST)
+
+This guy is the modern-day maker of all FNF mods (I'm talking 2024 and beyond, ever since Hit Single came out with Silly Billy): [Churgney Gurgney's YT Account](https://www.youtube.com/@churgneygurgney9895)
 
 ### Closing Words
 

@@ -2,7 +2,7 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (30) pages so far**
+**Here are the (31) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
 * [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)
 * [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
@@ -33,6 +33,7 @@
 * [The Week 8 is Real (Can we get much higher)](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Week%208%20is%20Real!%20(Can%20we%20get%20much%20higher)) (August 5 2025 8:35 pm EST)
 * [Saruky's WIPs are amazing (+ Makeship Extended)](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Saruky%E2%80%99s%20WIPs%20are%20Amazing%20(%2B%20Makeship%20Extended)) (August 13 2025 9:07 am EST)
 * [Last post of the summer](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Last%20post%20of%20the%20summer) (August 21 2025 1:46 pm EST)
+* [A quick update - Nothing new sadly :(](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/A%20quick%20update%20-%20Nothing%20new%20sadly%20%3A( ) (August 31 2025 12:57 pm EST)
 
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

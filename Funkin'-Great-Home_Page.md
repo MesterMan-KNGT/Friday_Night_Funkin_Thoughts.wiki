@@ -2,7 +2,7 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
 
-**Here are the (32) pages so far**
+**Here are the (33) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
 * [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)
 * [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
@@ -35,6 +35,7 @@
 * [Last post of the summer](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Last%20post%20of%20the%20summer) (August 21 2025 1:46 pm EST)
 * [A quick update - Nothing new sadly :(](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/A%20quick%20update%20-%20Nothing%20new%20sadly%20%3A( ) (August 31 2025 12:57 pm EST)
 * [Silksong finally came out!! Also 0.7.4 News](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Silksong%20finally%20came%20out!!%20Also%200.7.4%20News) (September 5 2025 1:28 pm EST)
+* [...Nothing New This Week, TBH](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/%E2%80%A6Nothing%20New%20This%20Week%2C%20TBH) (September 14 2025 9:47 am EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

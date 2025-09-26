@@ -37,6 +37,7 @@
 * [Silksong finally came out!! Also 0.7.4 News](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Silksong%20finally%20came%20out!!%20Also%200.7.4%20News) (September 5 2025 1:28 pm EST)
 * [...Nothing New This Week, TBH](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/%E2%80%A6Nothing%20New%20This%20Week%2C%20TBH) (September 14 2025 9:47 am EST)
 * [Pictures and Madness Day!](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pictures%20and%20Madness%20Day!) (September 21 2025 4:41 pm EST)
+* [Exam went well... also 0.7.6 news](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Exam%20went%20well%E2%80%A6%20also%200.7.6%20news) (September 26 2025 5:49 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

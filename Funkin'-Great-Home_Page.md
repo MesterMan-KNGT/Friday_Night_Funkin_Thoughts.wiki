@@ -38,6 +38,7 @@
 * [...Nothing New This Week, TBH](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/%E2%80%A6Nothing%20New%20This%20Week%2C%20TBH) (September 14 2025 9:47 am EST)
 * [Pictures and Madness Day!](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pictures%20and%20Madness%20Day!) (September 21 2025 4:41 pm EST)
 * [Exam went well... also 0.7.6 news](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Exam%20went%20well%E2%80%A6%20also%200.7.6%20news) (September 26 2025 5:49 pm EST)
+* [I knew Trojan Horse Theory was fake all along](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/I%20knew%20Trojan%20Horse%20Theory%20was%20fake%20all%20along) (October 12 2025 8:51 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

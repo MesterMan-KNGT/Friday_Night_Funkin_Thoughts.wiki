@@ -46,7 +46,7 @@
 * [Cory came back to FNF (kinda)](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Cory%20came%20back%20to%20FNF%20(kinda)) (November 28 6:21 pm EST)
 * [It's my birthday today, yippee](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/It%E2%80%99s%20my%20birthday%20today%2C%20yippee) (December 6th 9:16 am EST)
 * [The final weeks are upon us](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20final%20weeks%20are%20upon%20us) (December 13 8:31 pm EST)
-[No updates left for this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20updates%20left%20for%20this%20year) (December 22 3:30 pm EST)
+* [No updates left for this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20updates%20left%20for%20this%20year) (December 22 3:30 pm EST)
 *  [The Great Recap Post of 2025](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Great%20Recap%20Post%20of%202025) (December 29 8:30 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 

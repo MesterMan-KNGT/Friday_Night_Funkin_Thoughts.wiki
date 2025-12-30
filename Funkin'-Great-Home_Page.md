@@ -1,7 +1,7 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
-
+ 
 **Here are the (45) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
 * [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)

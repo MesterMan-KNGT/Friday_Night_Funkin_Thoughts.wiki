@@ -2,7 +2,7 @@
 ## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
  
-**Here are the (45) pages so far**
+**Here are the (46) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
 * [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)
 * [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
@@ -48,6 +48,7 @@
 * [The final weeks are upon us](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20final%20weeks%20are%20upon%20us) (December 13 8:31 pm EST)
 * [No updates left for this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20updates%20left%20for%20this%20year) (December 22 3:30 pm EST)
 *  [The Great Recap Post of 2025](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Great%20Recap%20Post%20of%202025) (December 29 8:30 pm EST)
+* [We're eating well this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/We%E2%80%99re%20eating%20well%20this%20year) (January 1 3:21 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

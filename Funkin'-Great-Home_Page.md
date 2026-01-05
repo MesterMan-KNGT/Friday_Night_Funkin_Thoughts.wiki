@@ -49,6 +49,7 @@
 * [No updates left for this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/No%20updates%20left%20for%20this%20year) (December 22 2025 3:30 pm EST)
 *  [The Great Recap Post of 2025](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Great%20Recap%20Post%20of%202025) (December 29 2025 8:30 pm EST)
 * [We're eating well this year](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/We%E2%80%99re%20eating%20well%20this%20year) (January 1 2026 3:21 pm EST)
+* [KPop and My (Semi) Obsession with It](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/KPop%20and%20My%20(Semi)%20Obsession%20with%20It) (January 5 2026 10:28 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

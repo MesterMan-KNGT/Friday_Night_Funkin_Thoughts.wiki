@@ -167,7 +167,7 @@ There's a competition for FNF mods being judged called FunkKast, check out their
 
 This guy is the modern-day maker of all FNF mods (I'm talking 2024 and beyond, ever since Hit Single came out with Silly Billy): [Churgney Gurgney's YT Account](https://www.youtube.com/@churgneygurgney9895)
 
-This small indie band did a collab with them and released it on Janurary 3rd, it's called SPAGHETTI, you may have heard of it/played it...anyways, go follow them: [LE SSERAFIM](https://x.com/le_sserafim)
+This small indie band did a collab with them and released it on Janurary 3rd, it's called SPAGHETTI, you may have heard of it/played it...anyways, go follow them: [LE SSERAFIM's Twitter Account](https://x.com/le_sserafim)
 ### Closing Words
 
 Still a WIP, expect more updates soon

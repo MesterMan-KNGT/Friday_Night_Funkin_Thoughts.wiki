@@ -14,7 +14,7 @@ Oh, and also HERE as well (for the Apple App Store): [FNF App](https://apps.appl
 
 If you wanna Play the demo from Ludum Dare 47: [FNF First Prototype](https://ninja-muffin24.itch.io/friday-night-funkin)
 
-There's also multiple websites which have FNF on it, like Poki, but I advise you to use the official ones linked above. The same goes for the mobile port, which'll be out soon.
+There's also multiple websites which have FNF on it, like Poki, but I advise you to use the official ones linked above. The same goes for the mobile port.
 
 _GitHub Links for anyone who wants to locate assets and create your own version of FridayNightFunkin:_
 

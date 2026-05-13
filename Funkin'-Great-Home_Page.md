@@ -53,6 +53,7 @@
 * [SPAGHETTI Levels done 100%](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/SPAGHETTI%20Levels%20done%20100%25) (January 11 2026 8:58 am EST)
 * [The New Schedule](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20New%20Schedule) (January 18 2026 9:05 am EST)
 * [The Remnants Mix Mod is Amazing](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Remnants%20Mix%20Mod%20is%20Amazing) (March 11, 2026, 3:14 pm EST)
+* [Quickest Update](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Quickest%20Update) (May 13, 2026, 6:46 pm EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

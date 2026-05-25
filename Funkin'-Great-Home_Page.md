@@ -54,7 +54,7 @@
 * [The New Schedule](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20New%20Schedule) (January 18 2026 9:05 am EST)
 * [The Remnants Mix Mod is Amazing](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Remnants%20Mix%20Mod%20is%20Amazing) (March 11, 2026, 3:14 pm EST)
 * [Quickest Update](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Quickest%20Update) (May 13, 2026, 6:46 pm EST)
-* [Camera Editor and Blog's 1 Year Anniversary](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Camera%20Editor%20and%20Blog%E2%80%99s%201%20Year%20Anniversary)
+* [Camera Editor and Blog's 1 Year Anniversary](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Camera%20Editor%20and%20Blog%E2%80%99s%201%20Year%20Anniversary) (May 24, 2026, 9:01 pm EST, updated ...)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

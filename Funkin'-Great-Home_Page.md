@@ -1,5 +1,5 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
-## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin at bay since 2025! 
+## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin: The Full *ss Game at bay since 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
  
 **Here are the (52) pages so far**

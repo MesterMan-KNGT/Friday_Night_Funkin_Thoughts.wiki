@@ -56,7 +56,7 @@
 * [Quickest Update](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Quickest%20Update) (May 13, 2026, 6:46 pm EST)
 * [Camera Editor and Blog's 1 Year Anniversary](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Camera%20Editor%20and%20Blog%E2%80%99s%201%20Year%20Anniversary) (May 24, 2026, 9:01 pm EST, updated May 25 2026, 8:25 am EST)
 * [The End of the FNF Blog Posting Era](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20End%20of%20the%20FNF%20Blog%20Posting%20Era) (June 1, 2026, 12:16 pm EST)
-* [FunkCon interviews were profound](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Funkcon%20interviews%20were%20profound) (July 4, 2026, 8:03 am EST)
+* [FunkCon interviews were profound](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Funkcon%20interviews%20were%20profound) (July 4, 2026, 8:03 am EST, last edited July 5, 2026, 8:12 am EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 

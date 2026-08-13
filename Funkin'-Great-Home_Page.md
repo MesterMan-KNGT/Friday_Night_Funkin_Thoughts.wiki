@@ -1,8 +1,8 @@
 # Welcome to the Friday_Night_Funkin_Thoughts wiki!
-## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin: The Full *ss Game at bay since 2025! 
+## Created by MesterMan KNGT as a way of keeping his impatientness of waiting for Friday Night Funkin: The Full *ss Game at bay since May 2025! 
 ## *Not a Daily Blog, maybe more Weekly, I guess, or whenever I feel like it*
  
-**Here are the (54) pages so far**
+**Here are the (55) pages so far**
 * [Literally the first post](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Literally%20the%20first%20official%20post) (May 15 2025 8:30 pm EST)
 * [Pico's Bisexuality (originally Pico's Homosexuality) ](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Pico's%20Bisexuality) (May 16 2025 3:30 pm EST, renamed July 12 2025 4:07 pm EST)
 * [The Parents Hate Him, WHY](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20Parents%20Hate%20Him%2C%20WHY) (May 17 2025 3:39 pm EST)
@@ -57,6 +57,7 @@
 * [Camera Editor and Blog's 1 Year Anniversary](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Camera%20Editor%20and%20Blog%E2%80%99s%201%20Year%20Anniversary) (May 24, 2026, 9:01 pm EST, updated May 25 2026, 8:25 am EST)
 * [The End of the FNF Blog Posting Era](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20End%20of%20the%20FNF%20Blog%20Posting%20Era) (June 1, 2026, 12:16 pm EST)
 * [FunkCon interviews were profound](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Funkcon%20interviews%20were%20profound) (July 4, 2026, 8:03 am EST, last edited July 5, 2026, 8:12 am EST)
+* [(Babe Wake Up) New Funkin Mod Menu](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/(Babe%20Wake%20Up)%20New%20Funkin%20Mod%20Menu) (August 13, 2026, 11:10 am EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 
@@ -66,6 +67,4 @@ Mobile Version can be found here (Must be using iOS 16.0 or Android device with 
 
 Old Link I used (for those who want it installed Google Play style): [FNF on Google Play for Google Pixels and such](https://play.google.com/store/apps/details?id=me.funkin.fnf)
 
-
-
-Update: I'm back, time to publish some more bloggies. I won't force myself though, that was my problem last time, and look where THAT got me, honestly, tsk tsk tsk
+Disclaimer: I won't be publishing bloggies daily or even weekly, just whenever I feel like it or when I have some free time (this means more will be published during the Winter and Summer months, possibly the Spring month too)

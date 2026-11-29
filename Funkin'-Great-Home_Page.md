@@ -58,6 +58,7 @@
 * [The End of the FNF Blog Posting Era](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/The%20End%20of%20the%20FNF%20Blog%20Posting%20Era) (June 1, 2026, 12:16 pm EST)
 * [FunkCon interviews were profound](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Funkcon%20interviews%20were%20profound) (July 4, 2026, 8:03 am EST, last edited July 5, 2026, 8:12 am EST)
 * [(Babe Wake Up) New Funkin Mod Menu](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/(Babe%20Wake%20Up)%20New%20Funkin%20Mod%20Menu) (August 13, 2026, 11:10 am EST)
+* [Very Quick Update](https://github.com/MesterMan-KNGT/Friday_Night_Funkin_Thoughts/blob/the_main_branch_yooo/the_posts/Very%20Quick%20Update) (November 29, 2026, 8:49 am EST)
  
 Check out the game here: [Friday Night Funkin' Demo](https://ninja-muffin24.itch.io/funkin) 
 
